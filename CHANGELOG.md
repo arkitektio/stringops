@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.2.14 (2026-12-18)
+
+### Bug Fixes
+
+- Runs on arkitekt 19.9, rekuest 19.7 and mikro 16.2
+  ([`256b616`](https://github.com/arkitektio/stringops/commit/256b616edbbe50ed60b71a1b58f8b95476c83a5a))
+
+
 ## v0.2.13 (2026-11-25)
 
 ### Bug Fixes
